@@ -64,24 +64,15 @@
 
 | Proyecto | Stack | Qué es | Estado |
 | --- | --- | --- | --- |
-| **Proyecto-BangBoots-3D** | `-` | Modelos 3D, STL y diseno mecanico del BangBot (solo ultimas versiones) | privado |
+| **Niko Skills** | `Python` | Colección de skills genéricas para Claude Code / agentes IA: dev, negocio, contenido. | privado |
+| **Project-Pangea** | `JavaScript` | Game Project | Pangea, aventura de acción e investigación en pixel art | privado |
+| **Proyecto-BangBoots** | `C++` | Diseño educativo de robots expresivos con ESP32: arquitectura, materiales, app BangBoots y plan de validación. Prototipo pendiente de implementación. | privado |
 | **[niko-anime-extensions-for-aniyomi](https://github.com/Niko-Vanetti/niko-anime-extensions-for-aniyomi)** | `-` | Niko Extensions for Aniyomi - extensiones de anime en español | público |
 | **[niko-manga-extensions-for-aniyomi](https://github.com/Niko-Vanetti/niko-manga-extensions-for-aniyomi)** | `-` | Niko Manga Extensions for Aniyomi | público |
 | **aniyomi-extensions-fix** | `Kotlin` | Private fork of Kohi-den/extensions-source with fixes | privado |
-| **Game-Project** | `JavaScript` | Game Project | Pangea, aventura de acción e investigación en pixel art | privado |
 | **[Ascensor-de-controles-Electricos](https://github.com/Niko-Vanetti/Ascensor-de-controles-Electricos)** | `C` | Ascensor de controles electricos - HMI ESP32-P4 (CrowPanel P4) con logica por bloques, reconstruida desde el firmware de la placa | público |
-| **earth-trend-detective** | `Python` | NASA Space Apps Challenge 2026: find, visualize and test trends in Earth science variables | privado |
-| **Proyecto-BangBoots** | `C++` | Diseño educativo de robots expresivos con ESP32: arquitectura, materiales, app BangBoots y plan de validación. Prototipo pendiente de implementación. | privado |
-| **Carritos** | `-` | Proyecto Carritos | privado |
-| **WRO-Team** | `C` | - | privado |
-| **Niko Agents** | `Python` | Agentes y automatizaciones en Python con orquestación de flujos. | privado |
-| **Niko-Finanzas** | `-` | - | privado |
 | **[Niko IDE Verilog](https://ide-hdl-verilog.web.app)** | `TypeScript` | IDE web de Verilog en español: editor, simulación y vista RTL en el navegador. | privado |
-| **[KeyRotator](https://github.com/Niko-Vanetti/key-rotator)** | `TypeScript` | Extensión de VS Code para rotar API keys de proveedores de IA y correr un agente (NVIDIA Build/OpenRouter) con herramientas, modo agencia y análisis de viabilidad. | público |
 | **[GG Groups](https://github.com/Niko-Vanetti/gg-groups)** | `JavaScript` | Toda la barra de actividad en un panel: cada icono de la barra lateral visible a la vez, agrupado en carpetas que creas arrastrando un icono sobre otro. | público |
-| **[Niko Skills](https://github.com/Niko-Vanetti/niko-skills)** | `Markdown` | Colección de skills genéricas para Claude Code / agentes IA: dev, negocio, contenido. | público |
-| **[Game Guard](https://github.com/Niko-Vanetti/game-guard)** | `Python` | Bloqueo de videojuegos por horario en Windows. | público |
-| **[Windows Startup Manager](https://github.com/Niko-Vanetti/Windows-Startup-Manager)** | `Python` | App de escritorio en Python para optimizar Windows: gestiona los programas de inicio y desactiva servicios en segundo plano no esenciales de forma segura. | público |
 | **[Mercurio Systems](https://mercuriosystems.com/es/)** | `TypeScript` | Sistemas digitales para negocios: reservas online, CRM, automatización, dashboards y software a medida. | privado |
 | **[MoneyBoxRD](https://moneyboxrd.com)** | `Web` | Ahorro por certificados al 7% garantizado y descuentos en comercios afiliados. | privado |
 
@@ -126,6 +117,6 @@ Todo este perfil está generado por código. La cabecera, las métricas, el grá
 
 <div align="center">
 
-_Última actualización: 2026-12-05 15:38 UTC_
+_Última actualización: 2026-12-06 15:40 UTC_
 
 </div>
