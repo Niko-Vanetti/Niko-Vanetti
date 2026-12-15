@@ -64,6 +64,7 @@
 
 | Proyecto | Stack | Qué es | Estado |
 | --- | --- | --- | --- |
+| **Uraraka-Wrists** | `HTML` | Muñequeras de Uraraka (temporada 5) para cosplay, impresas en 3D | privado |
 | **[semaforo-inteligente](https://github.com/Niko-Vanetti/semaforo-inteligente)** | `C` | Semáforo inteligente con visión artificial (4 ESP32-CAM + YOLO11n) y control por PLC Mitsubishi FX2N - Controles Automáticos, ITLA | público |
 | **[Brazo-Robotico-WiFi](https://github.com/Niko-Vanetti/Brazo-Robotico-WiFi)** | `C++` | Brazo robotico WiFi 6-DOF con camara para ajedrez, PCB 90x65 mm y CAD nativo SOLIDWORKS 2025 | público |
 | **Niko Skills** | `Python` | Colección de skills genéricas para Claude Code / agentes IA: dev, negocio, contenido. | privado |
@@ -72,7 +73,6 @@
 | **[niko-anime-extensions-for-aniyomi](https://github.com/Niko-Vanetti/niko-anime-extensions-for-aniyomi)** | `-` | Niko Extensions for Aniyomi - extensiones de anime en español | público |
 | **[niko-manga-extensions-for-aniyomi](https://github.com/Niko-Vanetti/niko-manga-extensions-for-aniyomi)** | `-` | Niko Manga Extensions for Aniyomi | público |
 | **aniyomi-extensions-fix** | `Kotlin` | Private fork of Kohi-den/extensions-source with fixes | privado |
-| **[Ascensor-de-controles-Electricos](https://github.com/Niko-Vanetti/Ascensor-de-controles-Electricos)** | `C` | Ascensor de controles electricos - HMI ESP32-P4 (CrowPanel P4) con logica por bloques, reconstruida desde el firmware de la placa | público |
 | **[Niko IDE Verilog](https://ide-hdl-verilog.web.app)** | `TypeScript` | IDE web de Verilog en español: editor, simulación y vista RTL en el navegador. | privado |
 | **[GG Groups](https://github.com/Niko-Vanetti/gg-groups)** | `JavaScript` | Toda la barra de actividad en un panel: cada icono de la barra lateral visible a la vez, agrupado en carpetas que creas arrastrando un icono sobre otro. | público |
 | **[Mercurio Systems](https://mercuriosystems.com/es/)** | `TypeScript` | Sistemas digitales para negocios: reservas online, CRM, automatización, dashboards y software a medida. | privado |
@@ -119,6 +119,6 @@ Todo este perfil está generado por código. La cabecera, las métricas, el grá
 
 <div align="center">
 
-_Última actualización: 2026-12-13 21:39 UTC_
+_Última actualización: 2026-12-15 01:47 UTC_
 
 </div>
