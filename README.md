@@ -64,8 +64,8 @@
 
 | Proyecto | Stack | Qué es | Estado |
 | --- | --- | --- | --- |
+| **[kicad-ai-extension](https://github.com/Niko-Vanetti/kicad-ai-extension)** | `Python` | Extensión de KiCad 10 con chat de IA que diseña el circuito, busca datasheets y simula | público |
 | **kicad-ai-components** | `Python` | Base comunitaria de modelos de simulación para KiCad AI, sacados de datasheets | privado |
-| **kicad-ai-extension** | `Python` | Extensión de KiCad 10 con chat de IA que diseña el circuito, busca datasheets y simula | privado |
 | **Uraraka-Wrists** | `HTML` | Muñequeras de Uraraka (temporada 5) para cosplay, impresas en 3D | privado |
 | **[semaforo-inteligente](https://github.com/Niko-Vanetti/semaforo-inteligente)** | `C` | Semáforo inteligente con visión artificial (4 ESP32-CAM + YOLO11n) y control por PLC Mitsubishi FX2N - Controles Automáticos, ITLA | público |
 | **[Brazo-Robotico-WiFi](https://github.com/Niko-Vanetti/Brazo-Robotico-WiFi)** | `C++` | Brazo robotico WiFi 6-DOF con camara para ajedrez, PCB 90x65 mm y CAD nativo SOLIDWORKS 2025 | público |
@@ -121,6 +121,6 @@ Todo este perfil está generado por código. La cabecera, las métricas, el grá
 
 <div align="center">
 
-_Última actualización: 2026-12-17 13:08 UTC_
+_Última actualización: 2026-12-18 12:47 UTC_
 
 </div>
