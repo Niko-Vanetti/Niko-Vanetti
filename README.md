@@ -64,6 +64,7 @@
 
 | Proyecto | Stack | Qué es | Estado |
 | --- | --- | --- | --- |
+| **[niko-extensions-for-aniyomi](https://github.com/Niko-Vanetti/niko-extensions-for-aniyomi)** | `JavaScript` | Niko Extensions para Aniyomi y Mangayomi (anime y manga en español) | público |
 | **[kicad-ai-extension](https://github.com/Niko-Vanetti/kicad-ai-extension)** | `Python` | Extensión de KiCad 10 con chat de IA que diseña el circuito, busca datasheets y simula | público |
 | **kicad-ai-components** | `Python` | Base comunitaria de modelos de simulación para KiCad AI, sacados de datasheets | privado |
 | **Uraraka-Wrists** | `HTML` | Muñequeras de Uraraka (temporada 5) para cosplay, impresas en 3D | privado |
@@ -72,9 +73,6 @@
 | **Niko Skills** | `Python` | Colección de skills genéricas para Claude Code / agentes IA: dev, negocio, contenido. | privado |
 | **Project-Pangea** | `JavaScript` | Game Project | Pangea, aventura de acción e investigación en pixel art | privado |
 | **Proyecto-BangBoots** | `C++` | Diseño educativo de robots expresivos con ESP32: arquitectura, materiales, app BangBoots y plan de validación. Prototipo pendiente de implementación. | privado |
-| **[niko-anime-extensions-for-aniyomi](https://github.com/Niko-Vanetti/niko-anime-extensions-for-aniyomi)** | `-` | Niko Extensions for Aniyomi - extensiones de anime en español | público |
-| **[niko-manga-extensions-for-aniyomi](https://github.com/Niko-Vanetti/niko-manga-extensions-for-aniyomi)** | `-` | Niko Manga Extensions for Aniyomi | público |
-| **aniyomi-extensions-fix** | `Kotlin` | Private fork of Kohi-den/extensions-source with fixes | privado |
 | **[Niko IDE Verilog](https://ide-hdl-verilog.web.app)** | `TypeScript` | IDE web de Verilog en español: editor, simulación y vista RTL en el navegador. | privado |
 | **[GG Groups](https://github.com/Niko-Vanetti/gg-groups)** | `JavaScript` | Toda la barra de actividad en un panel: cada icono de la barra lateral visible a la vez, agrupado en carpetas que creas arrastrando un icono sobre otro. | público |
 | **[Mercurio Systems](https://mercuriosystems.com/es/)** | `TypeScript` | Sistemas digitales para negocios: reservas online, CRM, automatización, dashboards y software a medida. | privado |
@@ -121,6 +119,6 @@ Todo este perfil está generado por código. La cabecera, las métricas, el grá
 
 <div align="center">
 
-_Última actualización: 2026-12-18 12:47 UTC_
+_Última actualización: 2026-12-19 12:11 UTC_
 
 </div>
