@@ -64,12 +64,15 @@
 
 | Proyecto | Stack | Qué es | Estado |
 | --- | --- | --- | --- |
+| **[Brazo-Robotico-WiFi](https://github.com/Niko-Vanetti/Brazo-Robotico-WiFi)** | `HTML` | Brazo robotico WiFi 6-DOF con camara para ajedrez, PCB 90x65 mm y CAD nativo SOLIDWORKS 2025 | público |
+| **simulador-de-conduccion** | `C` | Simulador de conducción con ESP32-C6 en PETG: volante, palancas, caja H, freno de mano y pedales | privado |
+| **TraceEditor** | `Rust` | Editor de video en Rust, basado en FilmCraft (MIT o Apache-2.0) | privado |
+| **editor-video-libre** | `HTML` | Especificación, marca y biblioteca de recursos de TraceEditor | privado |
 | **[niko-extensions-for-aniyomi](https://github.com/Niko-Vanetti/niko-extensions-for-aniyomi)** | `JavaScript` | Niko Extensions para Aniyomi y Mangayomi (anime y manga en español) | público |
 | **[kicad-ai-extension](https://github.com/Niko-Vanetti/kicad-ai-extension)** | `Python` | Extensión de KiCad 10 con chat de IA que diseña el circuito, busca datasheets y simula | público |
 | **kicad-ai-components** | `Python` | Base comunitaria de modelos de simulación para KiCad AI, sacados de datasheets | privado |
 | **Uraraka-Wrists** | `HTML` | Muñequeras de Uraraka (temporada 5) para cosplay, impresas en 3D | privado |
 | **[semaforo-inteligente](https://github.com/Niko-Vanetti/semaforo-inteligente)** | `C` | Semáforo inteligente con visión artificial (4 ESP32-CAM + YOLO11n) y control por PLC Mitsubishi FX2N - Controles Automáticos, ITLA | público |
-| **[Brazo-Robotico-WiFi](https://github.com/Niko-Vanetti/Brazo-Robotico-WiFi)** | `C++` | Brazo robotico WiFi 6-DOF con camara para ajedrez, PCB 90x65 mm y CAD nativo SOLIDWORKS 2025 | público |
 | **Niko Skills** | `Python` | Colección de skills genéricas para Claude Code / agentes IA: dev, negocio, contenido. | privado |
 | **Project-Pangea** | `JavaScript` | Game Project | Pangea, aventura de acción e investigación en pixel art | privado |
 | **Proyecto-BangBoots** | `C++` | Diseño educativo de robots expresivos con ESP32: arquitectura, materiales, app BangBoots y plan de validación. Prototipo pendiente de implementación. | privado |
@@ -119,6 +122,6 @@ Todo este perfil está generado por código. La cabecera, las métricas, el grá
 
 <div align="center">
 
-_Última actualización: 2026-12-22 14:02 UTC_
+_Última actualización: 2026-12-23 13:51 UTC_
 
 </div>
