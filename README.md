@@ -64,8 +64,8 @@
 
 | Proyecto | Stack | Qué es | Estado |
 | --- | --- | --- | --- |
+| **[kicad-ai-components](https://github.com/Niko-Vanetti/kicad-ai-components)** | `JavaScript` | Base comunitaria de modelos de simulación para KiCad AI, sacados de datasheets | público |
 | **trituradora-petg** | `Python` | Trituradora de doble eje para reciclar PETG claro (diseño mecánico, archivos de fabricación y lista de compras) | privado |
-| **[kicad-ai-components](https://github.com/Niko-Vanetti/kicad-ai-components)** | `Python` | Base comunitaria de modelos de simulación para KiCad AI, sacados de datasheets | público |
 | **[Brazo-Robotico-WiFi](https://github.com/Niko-Vanetti/Brazo-Robotico-WiFi)** | `HTML` | Brazo robotico WiFi 6-DOF con camara para ajedrez, PCB 90x65 mm y CAD nativo SOLIDWORKS 2025 | público |
 | **simulador-de-conduccion** | `C` | Simulador de conducción con ESP32-C6 en PETG: volante, palancas, caja H, freno de mano y pedales | privado |
 | **TraceEditor** | `Rust` | Editor de video en Rust, basado en FilmCraft (MIT o Apache-2.0) | privado |
@@ -123,6 +123,6 @@ Todo este perfil está generado por código. La cabecera, las métricas, el grá
 
 <div align="center">
 
-_Última actualización: 2026-12-25 13:49 UTC_
+_Última actualización: 2026-12-26 13:06 UTC_
 
 </div>
