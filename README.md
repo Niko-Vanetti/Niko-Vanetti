@@ -64,6 +64,7 @@
 
 | Proyecto | Stack | Qué es | Estado |
 | --- | --- | --- | --- |
+| **Proyecto-BangBoots** | `HTML` | Diseño educativo de robots expresivos con ESP32: arquitectura, materiales, app BangBoots y plan de validación. Prototipo pendiente de implementación. | privado |
 | **[kicad-ai-components](https://github.com/Niko-Vanetti/kicad-ai-components)** | `JavaScript` | Base comunitaria de modelos de simulación para KiCad AI, sacados de datasheets | público |
 | **trituradora-petg** | `Python` | Trituradora de doble eje para reciclar PETG claro (diseño mecánico, archivos de fabricación y lista de compras) | privado |
 | **[Brazo-Robotico-WiFi](https://github.com/Niko-Vanetti/Brazo-Robotico-WiFi)** | `HTML` | Brazo robotico WiFi 6-DOF con camara para ajedrez, PCB 90x65 mm y CAD nativo SOLIDWORKS 2025 | público |
@@ -76,7 +77,6 @@
 | **[semaforo-inteligente](https://github.com/Niko-Vanetti/semaforo-inteligente)** | `C` | Semáforo inteligente con visión artificial (4 ESP32-CAM + YOLO11n) y control por PLC Mitsubishi FX2N - Controles Automáticos, ITLA | público |
 | **Niko Skills** | `Python` | Colección de skills genéricas para Claude Code / agentes IA: dev, negocio, contenido. | privado |
 | **Project-Pangea** | `JavaScript` | Game Project | Pangea, aventura de acción e investigación en pixel art | privado |
-| **Proyecto-BangBoots** | `C++` | Diseño educativo de robots expresivos con ESP32: arquitectura, materiales, app BangBoots y plan de validación. Prototipo pendiente de implementación. | privado |
 | **[Niko IDE Verilog](https://ide-hdl-verilog.web.app)** | `TypeScript` | IDE web de Verilog en español: editor, simulación y vista RTL en el navegador. | privado |
 | **[GG Groups](https://github.com/Niko-Vanetti/gg-groups)** | `JavaScript` | Toda la barra de actividad en un panel: cada icono de la barra lateral visible a la vez, agrupado en carpetas que creas arrastrando un icono sobre otro. | público |
 | **[Mercurio Systems](https://mercuriosystems.com/es/)** | `TypeScript` | Sistemas digitales para negocios: reservas online, CRM, automatización, dashboards y software a medida. | privado |
@@ -123,6 +123,6 @@ Todo este perfil está generado por código. La cabecera, las métricas, el grá
 
 <div align="center">
 
-_Última actualización: 2026-12-30 14:21 UTC_
+_Última actualización: 2026-12-31 14:33 UTC_
 
 </div>
